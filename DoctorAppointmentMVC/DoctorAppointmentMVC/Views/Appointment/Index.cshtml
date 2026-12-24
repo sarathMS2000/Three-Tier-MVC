@@ -1,0 +1,95 @@
+﻿@model DoctorAppointmentMVC.Models.PagedAppointmentsViewModel
+
+@{
+    ViewData["Title"] = "Appointments";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>Doctor Appointments</h2>
+    <a asp-action="Create" class="btn btn-primary">+ Book New Appointment</a>
+</div>
+
+@if (TempData["SuccessMessage"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        @TempData["SuccessMessage"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+    </div>
+}
+
+<!-- Search by Mobile Number -->
+<form asp-action="Index" method="get" class="row g-2 mb-4">
+    <div class="col-auto">
+        <input type="text" name="mobileSearch" value="@ViewBag.MobileSearch"
+               class="form-control" placeholder="Search 10-digit mobile..." maxlength="10" />
+    </div>
+    <div class="col-auto">
+        <button type="submit" class="btn btn-outline-primary">Search</button>
+        @if (!string.IsNullOrEmpty(ViewBag.MobileSearch))
+        {
+            <a asp-action="Index" class="btn btn-outline-secondary">Reset</a>
+        }
+    </div>
+</form>
+
+<table class="table table-bordered table-striped align-middle">
+    <thead class="table-dark">
+        <tr>
+            <th>Booking Ref</th>
+            <th>Patient Name</th>
+            <th>Mobile Number</th>
+            <th>Appointment Date</th>
+            <th>Description</th>
+            <th>Status</th>
+            <th style="width: 150px;">Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (Model.Data != null && Model.Data.Any())
+        {
+            foreach (var item in Model.Data)
+            {
+                <tr>
+                    <td><strong>@item.BookingReference</strong></td>
+                    <td>@item.Name</td>
+                    <td>@item.MobileNumber</td>
+                    <td>@item.AppointmentDate.ToString("dd-MMM-yyyy")</td>
+                    <td>@item.Description</td>
+                    <td>
+                        <span class="badge @(item.Status == "Open" ? "bg-success" : "bg-secondary")">
+                            @item.Status
+                        </span>
+                    </td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@item.AppointmentId" class="btn btn-sm btn-warning">Edit</a>
+                        <form asp-action="Delete" asp-route-id="@item.AppointmentId" method="post" class="d-inline"
+                              onsubmit="return confirm('Delete appointment @item.BookingReference?');">
+                            <button type="submit" class="btn btn-sm btn-danger">Delete</button>
+                        </form>
+                    </td>
+                </tr>
+            }
+        }
+        else
+        {
+            <tr>
+                <td colspan="7" class="text-center text-muted">No appointments found.</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<!-- Pagination Controls -->
+@if (Model.TotalPages > 1 && string.IsNullOrEmpty(ViewBag.MobileSearch))
+{
+    <nav>
+        <ul class="pagination">
+            @for (int i = 1; i <= Model.TotalPages; i++)
+            {
+                <li class="page-item @(i == Model.PageNumber ? "active" : "")">
+                    <a class="page-link" asp-action="Index" asp-route-pageNumber="@i" asp-route-pageSize="@Model.PageSize">@i</a>
+                </li>
+            }
+        </ul>
+    </nav>
+}
