@@ -1,0 +1,113 @@
+[
+  {
+    "ContainingType": "LoanApplicationApi.Controllers.LoansController",
+    "Method": "DeleteApplicationAsync",
+    "RelativePath": "api/Loans/DeleteApplicationAsync/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LoanApplicationApi.Controllers.LoansController",
+    "Method": "GetAllApplicationsAsync",
+    "RelativePath": "api/Loans/GetAllApplicationsAsync",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "pageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "pageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "status",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LoanApplicationApi.Controllers.LoansController",
+    "Method": "GetApplicationByIdAsync",
+    "RelativePath": "api/Loans/GetApplicationByIdAsync/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LoanApplicationApi.Controllers.LoansController",
+    "Method": "GetApplicationsByPanAsync",
+    "RelativePath": "api/Loans/GetApplicationsByPanAsync/{panNumber}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "panNumber",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LoanApplicationApi.Controllers.LoansController",
+    "Method": "SubmitApplicationAsync",
+    "RelativePath": "api/Loans/SubmitApplicationAsync",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "BusinessLogic.DTOs.CreateLoanDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "LoanApplicationApi.Controllers.LoansController",
+    "Method": "UpdateApplicationStatusAsync",
+    "RelativePath": "api/Loans/UpdateApplicationStatusAsync/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "dto",
+        "Type": "BusinessLogic.DTOs.UpdateLoanStatusDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

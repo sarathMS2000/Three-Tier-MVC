@@ -1,0 +1,15 @@
+D:\Three Tier MVC\LoanApplicationApi\BusinessLogic\bin\Debug\net8.0\BusinessLogic.deps.json
+D:\Three Tier MVC\LoanApplicationApi\BusinessLogic\bin\Debug\net8.0\BusinessLogic.dll
+D:\Three Tier MVC\LoanApplicationApi\BusinessLogic\bin\Debug\net8.0\BusinessLogic.pdb
+D:\Three Tier MVC\LoanApplicationApi\BusinessLogic\bin\Debug\net8.0\DataAccess.dll
+D:\Three Tier MVC\LoanApplicationApi\BusinessLogic\bin\Debug\net8.0\DataAccess.pdb
+D:\Three Tier MVC\LoanApplicationApi\BusinessLogic\obj\Debug\net8.0\BusinessLogic.csproj.AssemblyReference.cache
+D:\Three Tier MVC\LoanApplicationApi\BusinessLogic\obj\Debug\net8.0\BusinessLogic.GeneratedMSBuildEditorConfig.editorconfig
+D:\Three Tier MVC\LoanApplicationApi\BusinessLogic\obj\Debug\net8.0\BusinessLogic.AssemblyInfoInputs.cache
+D:\Three Tier MVC\LoanApplicationApi\BusinessLogic\obj\Debug\net8.0\BusinessLogic.AssemblyInfo.cs
+D:\Three Tier MVC\LoanApplicationApi\BusinessLogic\obj\Debug\net8.0\BusinessLogic.csproj.CoreCompileInputs.cache
+D:\Three Tier MVC\LoanApplicationApi\BusinessLogic\obj\Debug\net8.0\Business.CF5D6E35.Up2Date
+D:\Three Tier MVC\LoanApplicationApi\BusinessLogic\obj\Debug\net8.0\BusinessLogic.dll
+D:\Three Tier MVC\LoanApplicationApi\BusinessLogic\obj\Debug\net8.0\refint\BusinessLogic.dll
+D:\Three Tier MVC\LoanApplicationApi\BusinessLogic\obj\Debug\net8.0\BusinessLogic.pdb
+D:\Three Tier MVC\LoanApplicationApi\BusinessLogic\obj\Debug\net8.0\ref\BusinessLogic.dll

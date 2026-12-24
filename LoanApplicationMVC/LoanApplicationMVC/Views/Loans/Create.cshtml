@@ -1,0 +1,48 @@
+﻿@model LoanApplicationMVC.ViewModels.CreateLoanViewModel
+
+@{
+    ViewData["Title"] = "Apply for Loan";
+}
+
+<h2>Submit Loan Application</h2>
+
+<div asp-validation-summary="All" class="text-danger"></div>
+
+<form asp-action="Create" method="post">
+    <div class="mb-3">
+        <label asp-for="ApplicantName" class="form-label"></label>
+        <input asp-for="ApplicantName" class="form-control" placeholder="Enter full name" />
+        <span asp-validation-for="ApplicantName" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="PanNumber" class="form-label"></label>
+        <input asp-for="PanNumber" class="form-control text-uppercase" maxlength="10" placeholder="ABCDE1234F" />
+        <span asp-validation-for="PanNumber" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="MonthlyIncome" class="form-label"></label>
+        <input asp-for="MonthlyIncome" type="number" step="0.01" class="form-control" />
+        <span asp-validation-for="MonthlyIncome" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="LoanAmount" class="form-label"></label>
+        <input asp-for="LoanAmount" type="number" step="0.01" class="form-control" />
+        <span asp-validation-for="LoanAmount" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="TenureMonths" class="form-label"></label>
+        <input asp-for="TenureMonths" type="number" min="6" max="60" class="form-control" />
+        <span asp-validation-for="TenureMonths" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Submit Application</button>
+    <a asp-action="Index" class="btn btn-secondary">Back</a>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

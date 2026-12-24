@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Three Tier MVC\\LoanApplicationApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45E8AD2D-F6CC-99C0-B6AF-489676982DA4}|DataAccess\\DataAccess.csproj|d:\\three tier mvc\\loanapplicationapi\\dataaccess\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E8AD2D-F6CC-99C0-B6AF-489676982DA4}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1F1A96-5875-4240-B098-E6CE8F703631}|LoanApplicationApi\\LoanApplicationApi.csproj|d:\\three tier mvc\\loanapplicationapi\\loanapplicationapi\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1F1A96-5875-4240-B098-E6CE8F703631}|LoanApplicationApi\\LoanApplicationApi.csproj|solutionrelative:loanapplicationapi\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1F1A96-5875-4240-B098-E6CE8F703631}|LoanApplicationApi\\LoanApplicationApi.csproj|d:\\three tier mvc\\loanapplicationapi\\loanapplicationapi\\controllers\\loanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1F1A96-5875-4240-B098-E6CE8F703631}|LoanApplicationApi\\LoanApplicationApi.csproj|solutionrelative:loanapplicationapi\\controllers\\loanscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E8AD2D-F6CC-99C0-B6AF-489676982DA4}|DataAccess\\DataAccess.csproj|d:\\three tier mvc\\loanapplicationapi\\dataaccess\\dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{45E8AD2D-F6CC-99C0-B6AF-489676982DA4}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01E30B25-F83B-04BE-47BF-65C6F329008E}|BusinessLogic\\BusinessLogic.csproj|d:\\three tier mvc\\loanapplicationapi\\businesslogic\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01E30B25-F83B-04BE-47BF-65C6F329008E}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1F1A96-5875-4240-B098-E6CE8F703631}|LoanApplicationApi\\LoanApplicationApi.csproj|d:\\three tier mvc\\loanapplicationapi\\loanapplicationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0B1F1A96-5875-4240-B098-E6CE8F703631}|LoanApplicationApi\\LoanApplicationApi.csproj|solutionrelative:loanapplicationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0B1F1A96-5875-4240-B098-E6CE8F703631}|LoanApplicationApi\\LoanApplicationApi.csproj|d:\\three tier mvc\\loanapplicationapi\\loanapplicationapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0B1F1A96-5875-4240-B098-E6CE8F703631}|LoanApplicationApi\\LoanApplicationApi.csproj|solutionrelative:loanapplicationapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E8AD2D-F6CC-99C0-B6AF-489676982DA4}|DataAccess\\DataAccess.csproj|d:\\three tier mvc\\loanapplicationapi\\dataaccess\\repositories\\loanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E8AD2D-F6CC-99C0-B6AF-489676982DA4}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\repositories\\loanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E8AD2D-F6CC-99C0-B6AF-489676982DA4}|DataAccess\\DataAccess.csproj|d:\\three tier mvc\\loanapplicationapi\\dataaccess\\interfaces\\iloanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E8AD2D-F6CC-99C0-B6AF-489676982DA4}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\interfaces\\iloanrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45E8AD2D-F6CC-99C0-B6AF-489676982DA4}|DataAccess\\DataAccess.csproj|d:\\three tier mvc\\loanapplicationapi\\dataaccess\\entities\\loanapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45E8AD2D-F6CC-99C0-B6AF-489676982DA4}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\entities\\loanapplication.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01E30B25-F83B-04BE-47BF-65C6F329008E}|BusinessLogic\\BusinessLogic.csproj|d:\\three tier mvc\\loanapplicationapi\\businesslogic\\dtos\\loandtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01E30B25-F83B-04BE-47BF-65C6F329008E}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\dtos\\loandtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01E30B25-F83B-04BE-47BF-65C6F329008E}|BusinessLogic\\BusinessLogic.csproj|d:\\three tier mvc\\loanapplicationapi\\businesslogic\\interfaces\\iloanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01E30B25-F83B-04BE-47BF-65C6F329008E}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\interfaces\\iloanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01E30B25-F83B-04BE-47BF-65C6F329008E}|BusinessLogic\\BusinessLogic.csproj|d:\\three tier mvc\\loanapplicationapi\\businesslogic\\services\\loanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01E30B25-F83B-04BE-47BF-65C6F329008E}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\services\\loanservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01E30B25-F83B-04BE-47BF-65C6F329008E}|BusinessLogic\\BusinessLogic.csproj|d:\\three tier mvc\\loanapplicationapi\\businesslogic\\businesslogic.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{01E30B25-F83B-04BE-47BF-65C6F329008E}|BusinessLogic\\BusinessLogic.csproj|solutionrelative:businesslogic\\businesslogic.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "D:\\Three Tier MVC\\LoanApplicationApi\\LoanApplicationApi\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "LoanApplicationApi\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "D:\\Three Tier MVC\\LoanApplicationApi\\LoanApplicationApi\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "LoanApplicationApi\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:30:08.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "D:\\Three Tier MVC\\LoanApplicationApi\\BusinessLogic\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\DependencyInjection.cs",
+              "ToolTip": "D:\\Three Tier MVC\\LoanApplicationApi\\BusinessLogic\\DependencyInjection.cs",
+              "RelativeToolTip": "BusinessLogic\\DependencyInjection.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAYwBIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:29:18.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DataAccess.csproj",
+              "DocumentMoniker": "D:\\Three Tier MVC\\LoanApplicationApi\\DataAccess\\DataAccess.csproj",
+              "RelativeDocumentMoniker": "DataAccess\\DataAccess.csproj",
+              "ToolTip": "D:\\Three Tier MVC\\LoanApplicationApi\\DataAccess\\DataAccess.csproj",
+              "RelativeToolTip": "DataAccess\\DataAccess.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-01T17:21:38.554Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\Three Tier MVC\\LoanApplicationApi\\DataAccess\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\Three Tier MVC\\LoanApplicationApi\\DataAccess\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "DataAccess\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:23:05.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoansController.cs",
+              "DocumentMoniker": "D:\\Three Tier MVC\\LoanApplicationApi\\LoanApplicationApi\\Controllers\\LoansController.cs",
+              "RelativeDocumentMoniker": "LoanApplicationApi\\Controllers\\LoansController.cs",
+              "ToolTip": "D:\\Three Tier MVC\\LoanApplicationApi\\LoanApplicationApi\\Controllers\\LoansController.cs",
+              "RelativeToolTip": "LoanApplicationApi\\Controllers\\LoansController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:30:44.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Three Tier MVC\\LoanApplicationApi\\LoanApplicationApi\\appsettings.json",
+              "RelativeDocumentMoniker": "LoanApplicationApi\\appsettings.json",
+              "ToolTip": "D:\\Three Tier MVC\\LoanApplicationApi\\LoanApplicationApi\\appsettings.json",
+              "RelativeToolTip": "LoanApplicationApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-01T17:32:56.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Three Tier MVC\\LoanApplicationApi\\LoanApplicationApi\\Program.cs",
+              "RelativeDocumentMoniker": "LoanApplicationApi\\Program.cs",
+              "ToolTip": "D:\\Three Tier MVC\\LoanApplicationApi\\LoanApplicationApi\\Program.cs",
+              "RelativeToolTip": "LoanApplicationApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:31:18.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoanRepository.cs",
+              "DocumentMoniker": "D:\\Three Tier MVC\\LoanApplicationApi\\DataAccess\\Repositories\\LoanRepository.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Repositories\\LoanRepository.cs",
+              "ToolTip": "D:\\Three Tier MVC\\LoanApplicationApi\\DataAccess\\Repositories\\LoanRepository.cs",
+              "RelativeToolTip": "DataAccess\\Repositories\\LoanRepository.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAkwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:26:12.67Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ILoanRepository.cs",
+              "DocumentMoniker": "D:\\Three Tier MVC\\LoanApplicationApi\\DataAccess\\Interfaces\\ILoanRepository.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Interfaces\\ILoanRepository.cs",
+              "ToolTip": "D:\\Three Tier MVC\\LoanApplicationApi\\DataAccess\\Interfaces\\ILoanRepository.cs",
+              "RelativeToolTip": "DataAccess\\Interfaces\\ILoanRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:25:24.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoanApplication.cs",
+              "DocumentMoniker": "D:\\Three Tier MVC\\LoanApplicationApi\\DataAccess\\Entities\\LoanApplication.cs",
+              "RelativeDocumentMoniker": "DataAccess\\Entities\\LoanApplication.cs",
+              "ToolTip": "D:\\Three Tier MVC\\LoanApplicationApi\\DataAccess\\Entities\\LoanApplication.cs",
+              "RelativeToolTip": "DataAccess\\Entities\\LoanApplication.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:22:24.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "LoanDtos.cs",
+              "DocumentMoniker": "D:\\Three Tier MVC\\LoanApplicationApi\\BusinessLogic\\DTOs\\LoanDtos.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\DTOs\\LoanDtos.cs",
+              "ToolTip": "D:\\Three Tier MVC\\LoanApplicationApi\\BusinessLogic\\DTOs\\LoanDtos.cs",
+              "RelativeToolTip": "BusinessLogic\\DTOs\\LoanDtos.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAA5wCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:26:59.705Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ILoanService.cs",
+              "DocumentMoniker": "D:\\Three Tier MVC\\LoanApplicationApi\\BusinessLogic\\Interfaces\\ILoanService.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Interfaces\\ILoanService.cs",
+              "ToolTip": "D:\\Three Tier MVC\\LoanApplicationApi\\BusinessLogic\\Interfaces\\ILoanService.cs",
+              "RelativeToolTip": "BusinessLogic\\Interfaces\\ILoanService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:27:47.496Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoanService.cs",
+              "DocumentMoniker": "D:\\Three Tier MVC\\LoanApplicationApi\\BusinessLogic\\Services\\LoanService.cs",
+              "RelativeDocumentMoniker": "BusinessLogic\\Services\\LoanService.cs",
+              "ToolTip": "D:\\Three Tier MVC\\LoanApplicationApi\\BusinessLogic\\Services\\LoanService.cs",
+              "RelativeToolTip": "BusinessLogic\\Services\\LoanService.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAkwJEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:28:50.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "BusinessLogic.csproj",
+              "DocumentMoniker": "D:\\Three Tier MVC\\LoanApplicationApi\\BusinessLogic\\BusinessLogic.csproj",
+              "RelativeDocumentMoniker": "BusinessLogic\\BusinessLogic.csproj",
+              "ToolTip": "D:\\Three Tier MVC\\LoanApplicationApi\\BusinessLogic\\BusinessLogic.csproj",
+              "RelativeToolTip": "BusinessLogic\\BusinessLogic.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-01T17:27:59.365Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
